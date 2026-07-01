@@ -1,0 +1,7 @@
+# ComfyUI Agnes Reference Node - Dependencies
+# ComfyUI 环境通常已包含 torch, numpy, Pillow
+# 视频节点还需要 ffmpeg (系统级依赖)
+
+torch
+numpy
+Pillow
